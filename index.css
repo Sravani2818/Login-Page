@@ -1,0 +1,150 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 10pt;
+  overflow: hidden;
+}
+
+:focus {
+  outline: none;
+}
+
+/* 🔹 Background Video */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.7);
+}
+
+/* 🔹 Section Layout */
+section {
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  padding: 20px;
+}
+
+/* Left Panel */
+section .leftPanel {
+  width: 400px;
+}
+
+section .leftPanel h1 {
+  font-size: 40pt;
+  color:whitesmoke;
+  text-shadow: 0 0 10px blue, 0 0 20px aqua;
+}
+
+section .leftPanel p {
+  font-size: 16pt;
+  color:ghostwhite;
+}
+
+/* Right Panel */
+section .rightPanel {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  color:aqua;
+  width: 350px;
+  height: 370px;
+  border-radius: 15px;
+  padding: 20px 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+  display: flex;
+  flex-direction: column;
+}
+
+section .rightPanel h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 20pt;
+  color: #fff;
+}
+
+/* Captions + Inputs */
+section .rightPanel .caption {
+  margin-top: 10px;
+  font-size: 12pt;
+}
+
+section .rightPanel input {
+  height: 38px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 5px;
+  padding: 0 10px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+section .rightPanel input::placeholder {
+  color: #ddd;
+}
+
+/* Forgot + Signup */
+section .rightPanel .fpassword {
+  margin-top: 5px;
+  text-align: right;
+}
+
+section .rightPanel .fpassword span,
+section .rightPanel .signup span {
+  color: #00aaff;
+  cursor: pointer;
+}
+
+section .rightPanel .fpassword span:hover,
+section .rightPanel .signup span:hover {
+  color:gold;
+}
+
+/* Button */
+section .rightPanel button {
+  height: 42px;
+  border: none;
+  border-radius: 5px;
+  background: linear-gradient(135deg, aqua, royalblue);
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: 0.5s;
+}
+
+section .rightPanel button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, teal, chartreuse );
+}
+
+/* Signup Label */
+section .rightPanel .signup {
+  margin-top: 25px;
+  text-align: center;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  section .leftPanel {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  section .rightPanel {
+    width: 90%;
+    height: auto;
+  }
+}
